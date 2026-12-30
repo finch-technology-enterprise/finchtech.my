@@ -103,8 +103,9 @@ export function websiteSchema() {
 /**
  * NexMenu.
  *
- * `offers` states only what is verifiable from the NexMenu plan catalog
- * (packages/shared/src/plans.ts): a free tier exists, paid plans start at RM29.
+ * `offers` states only what is verifiable from nexmenu.my/pricing: Base is
+ * RM39/month per outlet (first month RM10, once per restaurant for one
+ * outlet), prepaid. There is no free NexMenu plan.
  * `sameAs` here IS correct — nexmenu.my genuinely identifies NexMenu.
  */
 export function nexmenuSchema() {
@@ -126,9 +127,10 @@ export function nexmenuSchema() {
     brand: { '@type': 'Brand', name: 'NexMenu' },
     offers: {
       '@type': 'Offer',
-      price: '0',
+      price: '39',
       priceCurrency: 'MYR',
-      description: 'Free Lite plan available. Paid plans from RM29 per month.',
+      description:
+        'Base RM39 per month per outlet (first month RM10, once per restaurant for one outlet). Prepaid terms and add-ons on the NexMenu pricing page.',
       url: NEXMENU.pricing,
       availableAtOrFrom: { '@type': 'Country', name: 'Malaysia' },
     },

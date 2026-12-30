@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     'Payment and subscription terms for NexMenu — Malaysian Ringgit pricing, billing, payment gateways, and subscription conditions.',
 };
 
-const LAST_UPDATED = '1 September 2026';
+const LAST_UPDATED = '30 December 2026';
 
 const TOC = [
   { id: 'subscriptions', label: 'Merchant subscriptions' },
@@ -27,20 +27,25 @@ export default function PaymentPolicyPage() {
     >
       <Section id="subscriptions" title="1. Merchant subscriptions">
         <p>
-          NexMenu subscription prices are displayed in <strong>Malaysian Ringgit (RM)</strong>. Subscriptions are
-          payable through the checkout method during onboarding. Plans, features, and order limits are shown on the{' '}
-          <a href="/pricing" className="underline underline-offset-2">
+          NexMenu subscription prices are displayed in <strong>Malaysian Ringgit (RM)</strong>. Base is{' '}
+          <strong>RM39 per month per outlet</strong> (monthly equivalent; first month RM10, once per restaurant
+          for one outlet). Subscriptions are prepaid for the term selected and are payable through the checkout
+          method during onboarding. Base and add-on features, limits, current prices and prepaid terms are shown
+          on the{' '}
+          <a href="https://nexmenu.my/pricing" className="underline underline-offset-2">
             NexMenu pricing page
           </a>
           .
         </p>
         <p>
           The merchant is responsible for selecting the correct plan and providing accurate billing information.
-          Paid subscriptions are billed in advance on a monthly basis. Unless stated otherwise at checkout,
-          subscription fees are non-refundable for partial billing periods.
+          Paid subscriptions are billed in advance for the prepaid term selected; monthly figures are equivalents,
+          not monthly bills, and there is no automatic licence renewal. Unless stated otherwise at checkout,
+          subscription fees are non-refundable for partial prepaid terms.
         </p>
         <p>
-          Plan features and limits may change with reasonable prior notice. NexMenu charges zero commission on
+          Base and add-on features and limits may change with reasonable prior notice. NexMenu charges zero
+          commission on
           customer orders — subscription fees are separate from payment-gateway charges, settlement fees, or
           merchant-selected customer-order policies.
         </p>

@@ -83,18 +83,18 @@ export function NexMenuSpotlight() {
               <ArrowRight className="h-4 w-4" aria-hidden />
             </TrackedLink>
             <TrackedLink
-              href={NEXMENU.signupFree}
-              event="nexmenu_signup"
-              placement="spotlight_free"
+              href={NEXMENU.pricing}
+              event="nexmenu_pricing"
+              placement="spotlight_pricing"
               variant="secondary"
               size="lg"
             >
-              Start free
+              See pricing
             </TrackedLink>
           </div>
 
           <p className="mt-5 text-sm text-fg-subtle">
-            Free Lite plan available · paid plans from RM29/month ·{' '}
+            Base RM39/month per outlet · first month RM10 once per restaurant ·{' '}
             <TrackedLink
               href={NEXMENU.pricing}
               event="nexmenu_pricing"

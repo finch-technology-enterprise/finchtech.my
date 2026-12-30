@@ -11,7 +11,7 @@ const nextConfig: NextConfig = {
       // the accumulated signal to the canonical page instead.
       {
         source: '/pricing',
-        destination: 'https://nexmenu.my/product#pricing',
+        destination: 'https://nexmenu.my/pricing',
         permanent: true,
       },
       // Legal routes moved under /legal for a single compliance hub. These

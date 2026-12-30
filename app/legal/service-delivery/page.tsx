@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     'How NexMenu — a Finch Technology SaaS product — is delivered and activated. Digital service delivery for Malaysian businesses.',
 };
 
-const LAST_UPDATED = '1 September 2026';
+const LAST_UPDATED = '30 December 2026';
 
 const TOC = [
   { id: 'what-nexmenu-is', label: 'What NexMenu is' },
@@ -65,14 +65,17 @@ export default function ServiceDeliveryPage() {
 
       <Section id="activation" title="3. Activation and access">
         <p>
-          After signing up and selecting a plan, your NexMenu account is activated immediately. You can begin
+          After signing up and selecting a prepaid Base term, your NexMenu account is activated. You can begin
           setting up your menu, tables, and payment gateway straight away. Setup is described as taking minutes
           rather than days.
         </p>
         <p>
-          For paid plans, subscription billing begins at checkout and your account remains active for the duration
-          of the billing period. For the free Lite plan, no payment is required and your account remains active as
-          long as you use it.
+          Subscription billing begins at checkout for the prepaid term selected, and your account remains active
+          for the duration of that term. Current Base prices, prepaid terms and add-ons are shown on the{' '}
+          <a href="https://nexmenu.my/pricing" className="underline underline-offset-2">
+            NexMenu pricing page
+          </a>
+          .
         </p>
       </Section>
 

@@ -119,17 +119,18 @@ export default function NexMenuPage() {
                 <ArrowUpRight className="h-4 w-4" aria-hidden />
               </TrackedLink>
               <TrackedLink
-                href={NEXMENU.signupFree}
-                event="nexmenu_signup"
-                placement="bridge_hero_free"
+                href={NEXMENU.pricing}
+                event="nexmenu_pricing"
+                placement="bridge_hero_pricing"
                 variant="secondary"
                 size="lg"
               >
-                Start free
+                See pricing
               </TrackedLink>
             </div>
             <p className="mt-5 text-sm text-fg-subtle">
-              The demo is a fully loaded store — no signup, nothing to install.
+              Base is RM39/month per outlet (first month RM10, once per restaurant). The demo is a
+              fully loaded store — no signup, nothing to install.
             </p>
           </div>
 

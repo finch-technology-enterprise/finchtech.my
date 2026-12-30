@@ -44,14 +44,14 @@ export function ClosingCta() {
                 See the demo
               </TrackedLink>
               <TrackedLink
-                href={NEXMENU.signupFree}
-                event="nexmenu_signup"
-                placement="closing_free"
+                href={NEXMENU.pricing}
+                event="nexmenu_pricing"
+                placement="closing_pricing"
                 variant="ghost"
                 size="md"
                 full
               >
-                Start free
+                See pricing
               </TrackedLink>
             </div>
           </div>
