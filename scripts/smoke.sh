@@ -143,7 +143,7 @@ expect_body   /sitemap.xml '/products/nexmenu'
 expect_body   /robots.txt 'Sitemap:'
 
 echo "\nRedirects"
-expect_redirect /pricing 'nexmenu.my/product'
+expect_redirect /pricing 'nexmenu.my/pricing'
 expect_redirect /privacy '/legal/privacy'
 expect_redirect /terms '/legal/terms'
 expect_redirect /refund '/legal/refund'
