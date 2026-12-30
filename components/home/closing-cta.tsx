@@ -30,18 +30,19 @@ export function ClosingCta() {
             </span>
             <h3 className="mt-5 text-base font-semibold text-fg">I run a cafe or restaurant</h3>
             <p className="mt-2 flex-1 text-sm leading-relaxed text-fg-muted">
-              Try NexMenu with a full demo store — no signup, nothing to install.
+              Tell the NexMenu team about your setup on WhatsApp — they&apos;ll arrange a walkthrough.
             </p>
             <div className="mt-6 flex flex-col gap-2.5">
               <TrackedLink
                 href={NEXMENU.demo}
                 event="nexmenu_demo"
                 placement="closing_demo"
+                attribute={false}
                 variant="primary"
                 size="md"
                 full
               >
-                See the demo
+                Book a demo
               </TrackedLink>
               <TrackedLink
                 href={NEXMENU.pricing}

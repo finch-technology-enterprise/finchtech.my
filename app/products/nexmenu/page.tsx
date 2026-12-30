@@ -112,10 +112,11 @@ export default function NexMenuPage() {
                 href={NEXMENU.demo}
                 event="nexmenu_demo"
                 placement="bridge_hero"
+                attribute={false}
                 variant="primary"
                 size="lg"
               >
-                See the demo
+                Book a demo
                 <ArrowUpRight className="h-4 w-4" aria-hidden />
               </TrackedLink>
               <TrackedLink
@@ -129,8 +130,8 @@ export default function NexMenuPage() {
               </TrackedLink>
             </div>
             <p className="mt-5 text-sm text-fg-subtle">
-              Base is RM39/month per outlet (first month RM10, once per restaurant). The demo is a
-              fully loaded store — no signup, nothing to install.
+              Base is RM39/month per outlet (first month RM10, once per restaurant). No account or
+              card is needed to enquire.
             </p>
           </div>
 

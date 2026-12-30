@@ -157,11 +157,12 @@ export function SiteHeader() {
             href={NEXMENU.demo}
             event="nexmenu_demo"
             placement="header"
+            attribute={false}
             variant="primary"
             size="md"
           >
-            <span className="sm:hidden">Demo</span>
-            <span className="hidden sm:inline">See NexMenu demo</span>
+            <span className="sm:hidden">Book demo</span>
+            <span className="hidden sm:inline">Book a NexMenu demo</span>
           </TrackedLink>
 
           <button
@@ -215,11 +216,12 @@ export function SiteHeader() {
                 href={NEXMENU.demo}
                 event="nexmenu_demo"
                 placement="mobile_menu"
+                attribute={false}
                 variant="primary"
                 size="lg"
                 full
               >
-                See NexMenu demo
+                Book a NexMenu demo
               </TrackedLink>
               <TrackedLink
                 href={whatsappUrl('NexMenu')}

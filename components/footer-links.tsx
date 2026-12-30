@@ -53,10 +53,11 @@ export function FooterProductLinks() {
             href={NEXMENU.demo}
             event="nexmenu_demo"
             placement="footer"
+            attribute={false}
             unstyled
             className={LINK}
           >
-            NexMenu demo
+            Book a NexMenu demo
           </TrackedLink>
         </li>
         <li>

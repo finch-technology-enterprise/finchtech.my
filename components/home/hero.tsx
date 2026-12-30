@@ -46,10 +46,11 @@ export function Hero() {
               href={NEXMENU.demo}
               event="nexmenu_demo"
               placement="hero_primary"
+              attribute={false}
               variant="primary"
               size="lg"
             >
-              See NexMenu in action
+              Book a NexMenu demo
               <ArrowRight className="h-4 w-4" aria-hidden />
             </TrackedLink>
             <ButtonLink href="/products" variant="secondary" size="lg">

@@ -65,7 +65,7 @@ describe('site header', () => {
     await user.click(screen.getByRole('button', { name: /open menu/i }));
 
     const dialog = screen.getByRole('dialog');
-    expect(within(dialog).getByText(/See NexMenu demo/i)).toBeInTheDocument();
+    expect(within(dialog).getByText(/Book a NexMenu demo/i)).toBeInTheDocument();
     expect(within(dialog).getByText(/WhatsApp us/i)).toBeInTheDocument();
   });
 

@@ -76,10 +76,11 @@ export function NexMenuSpotlight() {
               href={NEXMENU.demo}
               event="nexmenu_demo"
               placement="spotlight_primary"
+              attribute={false}
               variant="primary"
               size="lg"
             >
-              See the demo
+              Book a demo
               <ArrowRight className="h-4 w-4" aria-hidden />
             </TrackedLink>
             <TrackedLink

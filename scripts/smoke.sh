@@ -159,9 +159,14 @@ expect_absent /contact 'not configured'
 # Content must be present in server HTML, not hidden behind hydration.
 expect_body / 'Software built for how Malaysian businesses'
 expect_absent / 'opacity:0'
+# nexmenu.my/demo and /auth/signup were removed on 2026-09-11; every demo
+# button now points at the WhatsApp number nexmenu.my/pricing uses.
+expect_body / 'wa.me/601175035797'
+expect_absent / 'nexmenu.my/demo'
+expect_absent / 'nexmenu.my/auth/signup'
 
 echo "\nOutbound product destinations"
-for url in https://nexmenu.my/demo https://nexmenu.my/product https://nexmenu.my/auth/signup https://geraiku.my/; do
+for url in https://nexmenu.my/pricing https://nexmenu.my/product https://geraiku.my/; do
   CHECKS=$((CHECKS + 1))
   got=''
   attempt=1

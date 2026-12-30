@@ -90,7 +90,9 @@ describe('public routes', () => {
 
   it('home page leads with the NexMenu demo as primary conversion', () => {
     const { container } = render(<HomePage />);
-    const demoLinks = container.querySelectorAll('a[href="https://nexmenu.my/demo"]');
+    // nexmenu.my/demo was removed; demo buttons point at the WhatsApp link
+    // nexmenu.my/pricing uses (+60 11-7503 5797).
+    const demoLinks = container.querySelectorAll('a[href^="https://wa.me/601175035797"]');
     expect(demoLinks.length).toBeGreaterThanOrEqual(1);
   });
 

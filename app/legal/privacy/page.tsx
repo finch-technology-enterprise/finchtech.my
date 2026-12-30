@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     'Privacy Policy for Finch Technology Enterprise (201603312160) — how we handle personal data on finchtech.my in line with the Personal Data Protection Act 2010 (PDPA).',
 };
 
-const LAST_UPDATED = '20 August 2026';
+const LAST_UPDATED = '30 December 2026';
 
 const TOC = [
   { id: 'what-we-collect', label: 'What personal data we collect' },
@@ -149,7 +149,7 @@ export default function PrivacyPage() {
           prevent the contact form from working correctly.
         </p>
         <p>
-          <strong>Measurement.</strong> We record which buttons are used — for example when someone opens the NexMenu
+          <strong>Measurement.</strong> We record which buttons are used — for example when someone books a NexMenu
           demo, clicks through to pricing, or starts a WhatsApp message — so we can tell which parts of the site are
           useful. These records contain only the action taken, where on the page it happened, the page path, the
           country of the request and the referring site. They do{' '}

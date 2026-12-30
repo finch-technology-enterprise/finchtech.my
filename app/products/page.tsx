@@ -86,10 +86,11 @@ export default function ProductsPage() {
                       href={NEXMENU.demo}
                       event="nexmenu_demo"
                       placement="products_nexmenu"
+                      attribute={false}
                       variant="secondary"
                       size="md"
                     >
-                      See the demo
+                      Book a demo
                       <ArrowUpRight className="h-4 w-4" aria-hidden />
                     </TrackedLink>
                   </div>
