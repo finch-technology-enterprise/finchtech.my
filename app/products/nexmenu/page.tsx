@@ -119,17 +119,18 @@ export default function NexMenuPage() {
                 <ArrowUpRight className="h-4 w-4" aria-hidden />
               </TrackedLink>
               <TrackedLink
-                href={NEXMENU.signupFree}
-                event="nexmenu_signup"
-                placement="bridge_hero_free"
+                href={NEXMENU.pricing}
+                event="nexmenu_pricing"
+                placement="bridge_hero_pricing"
                 variant="secondary"
                 size="lg"
               >
-                Start free
+                See pricing
               </TrackedLink>
             </div>
             <p className="mt-5 text-sm text-fg-subtle">
-              The demo is a fully loaded store — no signup, nothing to install.
+              Base is RM39/month per outlet (first month RM10, once per restaurant). The demo is a
+              fully loaded store — no signup, nothing to install.
             </p>
           </div>
 
@@ -179,7 +180,7 @@ export default function NexMenuPage() {
             <SectionHeading
               eyebrow="Who it is for"
               title="Built for the way Malaysian F&B runs"
-              lead="Ringgit pricing, local payment gateways, e-Invoice export, and support in the same timezone as your kitchen."
+              lead="Ringgit pricing, local payment gateways, and support in the same timezone as your kitchen."
             />
             <ul className="mt-8 space-y-3" role="list">
               {FOR_WHO.map((item) => (

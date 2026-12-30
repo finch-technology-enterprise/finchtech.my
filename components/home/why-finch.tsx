@@ -34,7 +34,7 @@ const PILLARS = [
   {
     icon: ShieldCheck,
     title: 'Built for local rules and local payments',
-    body: 'Ringgit pricing, PDPA-aware handling of personal data, e-Invoice export, and payments through Malaysian gateways.',
+    body: 'Ringgit pricing, PDPA-aware handling of personal data, and payments through Malaysian gateways.',
   },
 ] as const;
 

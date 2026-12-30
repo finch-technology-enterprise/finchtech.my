@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     'Refund and cancellation policy for NexMenu subscriptions and customer orders — how refunds are handled by Finch Technology Enterprise.',
 };
 
-const LAST_UPDATED = '1 September 2026';
+const LAST_UPDATED = '30 December 2026';
 
 const TOC = [
   { id: 'subscriptions', label: 'NexMenu subscription refunds' },
@@ -27,9 +27,9 @@ export default function RefundPage() {
     >
       <Section id="subscriptions" title="1. NexMenu subscription refunds">
         <p>
-          There are no routine refunds for an activated paid NexMenu subscription or for an unused portion of a
-          billing period. Merchants should review the plan, features, limits, and payment amount shown during
-          signup and checkout before purchasing.
+          There are no routine refunds for an activated paid NexMenu Base subscription or for an unused portion
+          of a prepaid term. Merchants should review the Base plan, any add-ons, features, limits, and payment
+          amount shown on the NexMenu pricing page and during signup and checkout before purchasing.
         </p>
         <p>
           NexMenu may review a refund request where there was a <strong>duplicate charge</strong>, a{' '}
@@ -44,17 +44,13 @@ export default function RefundPage() {
           <a href="mailto:support@finchtech.my" className="underline underline-offset-2">
             support@finchtech.my
           </a>
-          . Cancellation takes effect at the end of the current paid billing period. You will continue to have
-          access to NexMenu until that period ends.
+          . Cancellation takes effect at the end of the current prepaid term. You will continue to have access
+          to NexMenu until that term ends.
         </p>
         <p>
-          Cancellation does not entitle you to a refund or credit for the remaining portion of the current billing
-          period, unless a refund is warranted under the subscription refund terms above (for example, a confirmed
-          billing error).
-        </p>
-        <p>
-          If you are on the free Lite plan, you may stop using NexMenu at any time. No cancellation process is
-          required for the free plan.
+          Cancellation does not entitle you to a refund or credit for the remaining portion of the current
+          prepaid term, unless a refund is warranted under the subscription refund terms above (for example, a
+          confirmed billing error).
         </p>
       </Section>
 

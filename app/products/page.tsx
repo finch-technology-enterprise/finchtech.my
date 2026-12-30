@@ -69,7 +69,9 @@ export default function ProductsPage() {
                       <dt className="text-eyebrow font-semibold uppercase text-fg-subtle">
                         Plans
                       </dt>
-                      <dd className="mt-1 text-sm text-fg">Free Lite plan · paid from RM29/month</dd>
+                      <dd className="mt-1 text-sm text-fg">
+                        Base RM39/month per outlet · first month RM10
+                      </dd>
                     </div>
                   </dl>
                   <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">

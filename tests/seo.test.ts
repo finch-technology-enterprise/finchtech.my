@@ -145,8 +145,21 @@ describe('structured data', () => {
 describe('outbound product destinations', () => {
   it('uses the verified NexMenu conversion routes', () => {
     expect(NEXMENU.demo).toBe('https://nexmenu.my/demo');
-    expect(NEXMENU.signupFree).toBe('https://nexmenu.my/auth/signup?plan=lite');
-    expect(NEXMENU.pricing).toBe('https://nexmenu.my/product#pricing');
+    expect(NEXMENU.pricing).toBe('https://nexmenu.my/pricing');
+    // There is no free/Lite NexMenu plan to deep-link to.
+    expect(Object.values(NEXMENU).some((url) => url.includes('lite'))).toBe(false);
+  });
+
+  it('NexMenu structured data states the current Base price, not a free plan', () => {
+    const schema = nexmenuSchema() as {
+      offers: { price: string; priceCurrency: string; description: string; url: string };
+    };
+    expect(schema.offers.price).toBe('39');
+    expect(schema.offers.priceCurrency).toBe('MYR');
+    expect(schema.offers.description).toMatch(/RM39/);
+    expect(schema.offers.description).toMatch(/first month RM10/);
+    expect(schema.offers.description).not.toMatch(/free|Lite|RM29/i);
+    expect(schema.offers.url).toBe('https://nexmenu.my/pricing');
   });
 
   it('never points at a finchtech.my pricing page', () => {

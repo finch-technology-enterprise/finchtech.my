@@ -130,8 +130,10 @@ describe('UTM attribution model', () => {
     expect(params.getAll('utm_content')).toHaveLength(1);
   });
 
-  it('preserves the existing fragment on the pricing deep link', () => {
-    expect(withAttribution(NEXMENU.pricing, 'footer')).toContain('#pricing');
+  it('attributes the pricing deep link to nexmenu.my/pricing', () => {
+    const attributed = withAttribution(NEXMENU.pricing, 'footer');
+    expect(attributed).toContain('https://nexmenu.my/pricing');
+    expect(attributed).toContain('utm_content=footer');
   });
 
   it('returns the input unchanged if it is not a valid URL', () => {

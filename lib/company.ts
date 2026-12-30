@@ -57,18 +57,16 @@ export function whatsappUrl(context?: string): string {
 export const MAILTO = `mailto:${COMPANY.email}`;
 
 /**
- * NexMenu destinations — verified against the NexMenu repository
- * (packages/frontend/src/app/(marketing)/…) and live HTTP probes on 2026-09-02.
- * `?plan=<id>` is read by the signup page (auth/signup/page.tsx:22).
+ * NexMenu destinations — verified against the NexMenu repository and live
+ * pages. Pricing lives at nexmenu.my/pricing; there is no free NexMenu plan.
  */
 export const NEXMENU = {
   origin: 'https://nexmenu.my',
   home: 'https://nexmenu.my',
   demo: 'https://nexmenu.my/demo',
   signup: 'https://nexmenu.my/auth/signup',
-  signupFree: 'https://nexmenu.my/auth/signup?plan=lite',
   product: 'https://nexmenu.my/product',
-  pricing: 'https://nexmenu.my/product#pricing',
+  pricing: 'https://nexmenu.my/pricing',
   contact: 'https://nexmenu.my/contact',
   security: 'https://nexmenu.my/security',
   legal: 'https://nexmenu.my/legal',
