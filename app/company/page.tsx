@@ -37,7 +37,7 @@ const PRINCIPLES = [
   },
   {
     title: 'Local problems, properly solved',
-    body: 'Ringgit pricing, Malaysian payment gateways, e-Invoice export, thermal printers that exist in real kitchens. These are not add-ons for us; they are the starting requirements.',
+    body: 'Ringgit pricing, Malaysian payment gateways, thermal printers that exist in real kitchens. These are not add-ons for us; they are the starting requirements.',
   },
   {
     title: 'Small enough to answer directly',

@@ -11,7 +11,7 @@ import { breadcrumbSchema, jsonLd } from '@/lib/schema';
 export const metadata: Metadata = {
   title: 'Capabilities',
   description:
-    'The engineering behind Finch Technology products: Malaysian payment gateways, ESC/POS thermal printing, restaurant operations, e-Invoice export, and cloud platform engineering on Cloudflare.',
+    'The engineering behind Finch Technology products: Malaysian payment gateways, ESC/POS thermal printing, restaurant operations, and cloud platform engineering on Cloudflare.',
   alternates: { canonical: '/capabilities' },
 };
 

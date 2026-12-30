@@ -6,7 +6,7 @@ import { CreditCard, Cloud, FileText, Printer, Store, Workflow } from 'lucide-re
  * Constraint applied strictly: every claim here is substantiated by something
  * that actually exists in the Finch product estate. Where a specific integration
  * is named, it is because the NexMenu codebase implements it (payment gateway
- * settings, printing/ESC-POS surfaces, e-Invoice export, Cloudflare runtime).
+ * settings, printing/ESC-POS surfaces, Cloudflare runtime).
  *
  * No "world-class", "enterprise-grade", "industry-leading", "99.99%" or SLA
  * claims — the audit found those unsupported, and they remain unsupported.
@@ -63,11 +63,10 @@ export const CAPABILITIES: Capability[] = [
   {
     icon: FileText,
     title: 'Malaysian compliance',
-    summary: 'e-Invoice export and PDPA-aware data handling.',
+    summary: 'PDPA-aware data handling for Malaysian businesses.',
     detail:
-      'Local requirements are built into the products rather than bolted on. Merchants can export invoice data for LHDN e-Invoice submission, and personal data is handled in line with the Personal Data Protection Act 2010.',
+      'Local requirements are built into the products rather than bolted on. Personal data is handled in line with the Personal Data Protection Act 2010.',
     points: [
-      'e-Invoice export from sales records',
       'Tax configuration per merchant',
       'PDPA-aligned privacy practices',
       'Ringgit pricing and local billing',

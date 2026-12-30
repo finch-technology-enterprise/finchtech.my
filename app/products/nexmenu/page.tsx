@@ -180,7 +180,7 @@ export default function NexMenuPage() {
             <SectionHeading
               eyebrow="Who it is for"
               title="Built for the way Malaysian F&B runs"
-              lead="Ringgit pricing, local payment gateways, e-Invoice export, and support in the same timezone as your kitchen."
+              lead="Ringgit pricing, local payment gateways, and support in the same timezone as your kitchen."
             />
             <ul className="mt-8 space-y-3" role="list">
               {FOR_WHO.map((item) => (
