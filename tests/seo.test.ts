@@ -144,7 +144,11 @@ describe('structured data', () => {
 
 describe('outbound product destinations', () => {
   it('uses the verified NexMenu conversion routes', () => {
-    expect(NEXMENU.demo).toBe('https://nexmenu.my/demo');
+    // nexmenu.my/demo and /auth/signup were removed on 2026-09-11; the demo
+    // route is the WhatsApp link nexmenu.my/pricing itself uses.
+    expect(NEXMENU.demo).toBe(
+      'https://wa.me/601175035797?text=Hi+NexMenu%21+I%27d+like+a+demo+and+to+discuss+NexMenu+pricing.+Please+help+me+choose+a+plan+and+check+my+setup.',
+    );
     expect(NEXMENU.pricing).toBe('https://nexmenu.my/pricing');
     // There is no free/Lite NexMenu plan to deep-link to.
     expect(Object.values(NEXMENU).some((url) => url.includes('lite'))).toBe(false);
@@ -164,6 +168,9 @@ describe('outbound product destinations', () => {
 
   it('never points at a finchtech.my pricing page', () => {
     // Pricing ownership belongs to nexmenu.my; /pricing here is a 308 redirect.
-    expect(Object.values(NEXMENU).every((url) => url.startsWith('https://nexmenu.my'))).toBe(true);
+    // The one exception is demo, which is a wa.me link (see above).
+    const { demo, ...rest } = NEXMENU;
+    expect(demo.startsWith('https://wa.me/601175035797')).toBe(true);
+    expect(Object.values(rest).every((url) => url.startsWith('https://nexmenu.my'))).toBe(true);
   });
 });

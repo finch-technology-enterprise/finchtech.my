@@ -57,14 +57,16 @@ export function whatsappUrl(context?: string): string {
 export const MAILTO = `mailto:${COMPANY.email}`;
 
 /**
- * NexMenu destinations — verified against the NexMenu repository and live
- * pages. Pricing lives at nexmenu.my/pricing; there is no free NexMenu plan.
+ * NexMenu destinations — verified against live nexmenu.my pages.
+ * Pricing lives at nexmenu.my/pricing; there is no free NexMenu plan.
+ * nexmenu.my/demo and /auth/signup were removed on 2026-09-11, so "demo"
+ * is the WhatsApp "Book a demo" link nexmenu.my/pricing itself uses
+ * (+60 11-7503 5797). There is no signup deep-link to point at.
  */
 export const NEXMENU = {
   origin: 'https://nexmenu.my',
   home: 'https://nexmenu.my',
-  demo: 'https://nexmenu.my/demo',
-  signup: 'https://nexmenu.my/auth/signup',
+  demo: 'https://wa.me/601175035797?text=Hi+NexMenu%21+I%27d+like+a+demo+and+to+discuss+NexMenu+pricing.+Please+help+me+choose+a+plan+and+check+my+setup.',
   product: 'https://nexmenu.my/product',
   pricing: 'https://nexmenu.my/pricing',
   contact: 'https://nexmenu.my/contact',
