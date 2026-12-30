@@ -149,8 +149,9 @@ export default function PrivacyPage() {
           prevent the contact form from working correctly.
         </p>
         <p>
-          <strong>Measurement.</strong> We record which buttons are used — for example when someone books a NexMenu
-          demo, clicks through to pricing, or starts a WhatsApp message — so we can tell which parts of the site are
+          <strong>Measurement.</strong> We record which buttons are used — for example when someone taps
+          “Book a demo”, clicks through to pricing, or starts a WhatsApp message — so we can tell which parts of
+          the site are
           useful. These records contain only the action taken, where on the page it happened, the page path, the
           country of the request and the referring site. They do{' '}
           <strong>not</strong> contain your name, email address, phone number, message, or any identifier that
